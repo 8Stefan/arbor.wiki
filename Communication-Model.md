@@ -39,3 +39,9 @@ The intersections of these parametrized functions are illustrated in the image b
 They provide us with the values of _p_ corresponding to the given _nr_ and _cpr_, which are then plugged in either of the parametrized functions in order to get the appropriate Y-axis value. This is the logarithm of the expected execution time, and thus the final expression (in Wolfram Mathematica) is:
 
 ![](https://gist.githubusercontent.com/8Stefan/368e4d4eae66b2c4d55352761b5dbce2/raw/e7adabef6fab99e49f143821dc8f7587e8069cd1/FinalExpression.svg)
+
+These results were compared to the actual ones in the following graph, where blue dots represent the actual execution times, whereas the red ones represent the estimates: ![](https://gist.githubusercontent.com/8Stefan/fc4f68310ca135644ec4cad5fcf81f7c/raw/9dbd23c68c22301d84835259b2a2a03328a7e1c9/ComparisonGraph.svg)
+
+This is neatly summarized in a table:
+
+![](https://gist.githubusercontent.com/8Stefan/37edca8a1bb54986fce664028a818718/raw/50f6b16103b0cba6c24f9744b9d96a8324bc0280/SummaryTable.svg)
